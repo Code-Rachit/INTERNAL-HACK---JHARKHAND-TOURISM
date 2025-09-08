@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Jharkhand Eco & Cultural Tourism</title>
+  <link rel="stylesheet" href="style.css" />
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet/dist/leaflet.css"
+  />
+</head>
+<body>
+  <header>
+  <div class="logo-container">
+    <img src="images/logo.jpg" alt="Logo" class="logo" />
+  </div>
+  <div class="center-content">
+    <h1>Welcome to Jharkhand</h1>
+    <nav>
+      <ul>
+        <li><a href="#tourism-view" class="cinematic-btn">Gallery</a></li>
+        <li><a href="#plans" class="cinematic-btn">Itinerary Planner</a></li>
+        <li><a href="#local-market" class="cinematic-btn">Marketplace</a></li>
+        <li><a href="#contact" class="cinematic-btn">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+  <section class="hero">
+    <h2>Discover Nature, Culture & Heritage</h2>
+    <p>Smart platform for eco and cultural tourism in Jharkhand.</p>
+  </section>
+
+  <section id="map-section">
+    <h2>Interactive Jharkhand Map</h2>
+    <div id="jh-map" style="height:350px; border-radius:12px;"></div>
+  </section>
+
+  <section id="tourism-view">
+  <h2>Tourism Highlights</h2>
+  <div class="collage-gallery">
+    <img src="images/img1.jpg" alt="Tourism 1" />
+    <img src="images/img2.jpg" alt="Tourism 2" />
+    <img src="images/img3.jpg" alt="Tourism 3" />
+    <img src="images/img4.jpg" alt="Tourism 4" />
+    <img src="images/img5.jpg" alt="Tourism 5" />
+    <img src="images/img6.jpg" alt="Tourism 6" />
+    <img src="images/img7.jpg" alt="Tourism 7" />
+    <img src="images/img8.jpg" alt="Tourism 8" />
+    <img src="images/img9.jpg" alt="Tourism 9" />
+    <img src="images/img10.jpg" alt="Tourism 10" />
+    <img src="images/img11.jpg" alt="Tourism 11" />
+    <img src="images/img12.jpg" alt="Tourism 12" />
+    <img src="images/img13.jpg" alt="Tourism 13" />
+    <img src="images/img14.jpg" alt="Tourism 14" />
+    <img src="images/img15.jpg" alt="Tourism 15" />
+    <img src="images/img16.jpg" alt="Tourism 16" />
+    </div>
+  </section>
+
+  <section id="plans">
+    <h2>AI Itinerary Planner</h2>
+    <form id="itinerary-form" class="itinerary-form">
+      <input type="text" placeholder="Where do you want to go?" required />
+      <input type="date" required />
+      <input type="number" min="1" placeholder="Days" required />
+      <button type="submit" class="vibrant-btn">Get Personalized Plan</button>
+    </form>
+    <div id="itinerary-result" class="itinerary-result"></div>
+  </section>
+
+  <section id="local-market">
+  <h2>Tribal Marketplace</h2>
+  <div class="market-grid">
+    <article class="market-card">
+      <img src="images/img19.jpg" alt="Sohrai Painting" />
+      <h3><a href="https://www.maatighar.com/sohrai-paintings-of-jharkhand?srsltid=AfmBOoq-GU2j-ziRCRUzdma1SwlgQ7kx2IB5a66FyCRMTilPi61DNBKT" target="_blank" rel="noopener">Sohrai Painting</a></h3>
+      <p>Traditional tribal wall painting packed with rich culture.</p>
+      <button onclick="window.open('https://www.maatighar.com/sohrai-paintings-of-jharkhand?srsltid=AfmBOoq-GU2j-ziRCRUzdma1SwlgQ7kx2IB5a66FyCRMTilPi61DNBKT')">Explore</button>
+    </article>
+
+    <article class="market-card">
+      <img src="images/img20.jpg" alt="Tribal Jewelry" />
+      <h3><a href="https://dhoraindia.in/collections/tribal-jewellery" target="_blank" rel="noopener">Tribal Jewelry</a></h3>
+      <p>Handcrafted ornaments with tribal motifs.</p>
+      <button onclick="window.open('https://dhoraindia.in/collections/tribal-jewellery', '_blank')">Buy Now</button>
+    </article>
+
+    <article class="market-card">
+      <img src="images/img21.jpg" alt="Eco Homestay" />
+      <h3><a href="https://www.tripadvisor.in/HotelsList-Jharkhand-Eco_Homestay-zfp18780764.html" target="_blank" rel="noopener">Eco Homestay</a></h3>
+      <p>Experience village life with eco-friendly homestays.</p>
+      <button onclick="window.open('https://www.tripadvisor.in/HotelsList-Jharkhand-Eco_Homestay-zfp18780764.html', '_blank')">Book</button>
+    </article>
+  </div>
+</section>
+
+
+  <section id="contact">
+    <h2>Contact & Feedback</h2>
+    <form
+      id="feedback-form"
+      action="mailto:iamviewer2006@gmail.com"
+      method="post"
+      enctype="text/plain"
+    >
+      <input type="text" placeholder="Name" name="name" required />
+      <input type="email" placeholder="Email" name="email" required />
+      <textarea placeholder="Your feedback" name="message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+
+    <p>&copy; 2025 Jharkhand Eco & Cultural Tourism</p>
+  </section>
+
+  <footer id="fancy-footer">
+    <p>Made with <span class="heart">❤️</span> by Cryptic Coders</p>
+  </footer>
+
+  <!-- Chatbot bot icon and popup -->
+  <div
+    id="bot-icon"
+    title="Chat with our AI"
+    aria-label="Open AI Chatbot"
+    role="button"
+    tabindex="0"
+  >
+    🤖
+  </div>
+
+  <div
+    id="chatbot-popup"
+    aria-live="polite"
+    aria-hidden="true"
+    role="dialog"
+    aria-label="AI Chatbot"
+  >
+    <div id="chatbot-window"></div>
+    <input
+      type="text"
+      id="chatbot-input"
+      placeholder="Ask anything about Jharkhand..."
+      autocomplete="off"
+    />
+    <button id="chatbot-send">Send</button>
+    <button id="chatbot-close" aria-label="Close chat">✖</button>
+  </div>
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
